@@ -4,6 +4,13 @@ Root module that completely stops OxygenOS 16 from downloading, nagging
 about, or flashing system updates — with an on/off toggle right on the
 module card.
 
+## Compatibility
+
+**Device-specific:** OxygenOS 16 / ColorOS 16 (OnePlus, OPPO) only. It
+targets the oplus OTA components listed below; on any other ROM every
+target is simply skipped and the module does nothing. Verified on a
+OnePlus 15 (OxygenOS 16, ROW).
+
 ## What it removes
 
 | Component | Package | What it does |
