@@ -1,0 +1,6 @@
+* text=auto
+*.sh text eol=lf
+*.md text eol=lf
+*.yml text eol=lf
+module.prop text eol=lf
+META-INF/** text eol=lf
