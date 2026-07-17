@@ -13,7 +13,7 @@ OTA_DIRS="
 "
 
 ui_print "======================================="
-ui_print " OxygenOS 16 OTA Remover"
+ui_print " OxygenOS 16 OTA Blocker"
 ui_print " by YxxX"
 ui_print "======================================="
 ui_print ""

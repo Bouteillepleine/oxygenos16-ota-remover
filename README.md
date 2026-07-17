@@ -1,4 +1,4 @@
-# OxygenOS 16 OTA Remover
+# OxygenOS 16 OTA Blocker
 
 Root module that completely stops OxygenOS 16 from downloading, nagging
 about, or flashing system updates — with an on/off toggle right on the
@@ -63,7 +63,7 @@ boot completes on Magisk — and the hidden apps return on reboot.
 ## Build
 
 ```sh
-./build.sh          # produces build/oxygenos16-ota-remover-vX.Y.Z.zip
+./build.sh          # produces build/oxygenos16-ota-blocker-vX.Y.Z.zip
 ./release.sh patch  # bump version, build, commit, tag
 ```
 

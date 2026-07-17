@@ -56,7 +56,7 @@ STATE=$(cat "$STATE_FILE" 2>/dev/null)
 [ -z "$STATE" ] && STATE=on
 
 echo "======================================="
-echo " OxygenOS 16 OTA Remover"
+echo " OxygenOS 16 OTA Blocker"
 echo "======================================="
 
 if [ "$STATE" = on ]; then

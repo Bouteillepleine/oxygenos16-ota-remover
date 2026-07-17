@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.3.0] - 2026-07-17
+
+### Changed
+- Renamed to **OxygenOS 16 OTA Blocker**; module id is now
+  `oxygenos16-ota-blocker`. Because the id changed, this installs as a
+  new module — if you are upgrading from a "Remover" build, remove the
+  old `oxygenos16-ota-remover` module in your manager.
+
 ## [1.2.0] - 2026-07-17
 
 ### Added

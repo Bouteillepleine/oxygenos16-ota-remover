@@ -3,7 +3,7 @@ set -euo pipefail
 
 # Build the flashable module zip into build/
 
-NAME=oxygenos16-ota-remover
+NAME=oxygenos16-ota-blocker
 VERSION=$(grep '^version=' module.prop | cut -d= -f2)
 
 mkdir -p build

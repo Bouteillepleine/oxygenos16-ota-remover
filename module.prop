@@ -1,6 +1,6 @@
-id=oxygenos16-ota-remover
-name=OxygenOS 16 OTA Remover
-version=v1.2.0
-versionCode=3
+id=oxygenos16-ota-blocker
+name=OxygenOS 16 OTA Blocker
+version=v1.3.0
+versionCode=4
 author=YxxX
-description=Removes OTA update components from OxygenOS 16
+description=Blocks OTA updates on OxygenOS 16
