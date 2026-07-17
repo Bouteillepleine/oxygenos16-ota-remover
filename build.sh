@@ -1,0 +1,22 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+# Build the flashable module zip into build/
+
+NAME=oxygenos16-ota-remover
+VERSION=$(grep '^version=' module.prop | cut -d= -f2)
+
+mkdir -p build
+OUT="build/${NAME}-${VERSION}.zip"
+rm -f "$OUT"
+
+zip -r9 "$OUT" \
+  module.prop \
+  customize.sh \
+  service.sh \
+  action.sh \
+  uninstall.sh \
+  META-INF
+
+echo ""
+echo "Built $OUT"

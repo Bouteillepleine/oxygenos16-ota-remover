@@ -1,0 +1,37 @@
+# Changelog
+
+## [1.2.0] - 2026-07-17
+
+### Added
+- Action button (`action.sh`): toggle OTA blocking on/off directly from the
+  root manager's module card (KernelSU/APatch, or Magisk 28+). Activating is
+  immediate (`pm disable`); mount-hiding aligns at the next reboot.
+- Live status on the module card: the description line updates to show
+  whether blocking is ON or OFF, including a reboot hint when apps are
+  still mount-hidden after deactivating.
+- Persistent toggle state: `service.sh` respects the state across reboots
+  and skips the pm fallback while blocking is off.
+
+## [1.1.0] - 2026-07-17
+
+### Added
+- `/system_ext/app/SAUHelper` (`com.oplus.sauhelper`) target — companion of
+  SystemAppUpdateService that was previously missed.
+- `com.oplus.sau` and `com.oplus.sauhelper` added to the pm fallback and
+  uninstall re-enable lists.
+
+### Fixed
+- Magisk overlays now actually mount: `.replace` markers are created under
+  `$MODPATH/system/...` (magic mount does not read top-level `/product` or
+  `/system_ext` module dirs).
+- Uninstall now reliably re-enables OTA packages: when run early in boot
+  (Magisk removes modules at post-fs-data, before the package manager is
+  up), a detached waiter re-enables them once boot completes.
+- Package checks are exact-anchored so e.g. `com.oplus.ota` cannot match a
+  longer package name.
+
+## [1.0.0] - 2026-02-16
+
+### Added
+- Initial release: removes OTA update components from OxygenOS 16 via
+  directory whiteouts/overlays with a boot-time `pm disable` fallback.

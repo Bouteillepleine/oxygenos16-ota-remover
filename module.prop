@@ -1,0 +1,6 @@
+id=oxygenos16-ota-remover
+name=OxygenOS 16 OTA Remover
+version=v1.2.0
+versionCode=3
+author=YxxX
+description=Removes OTA update components from OxygenOS 16
