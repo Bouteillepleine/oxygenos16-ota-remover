@@ -14,7 +14,7 @@ OTA_DIRS="
 
 ui_print "======================================="
 ui_print " OxygenOS 16 OTA Blocker"
-ui_print " by YxxX"
+ui_print " by XxxY"
 ui_print "======================================="
 ui_print ""
 
@@ -53,8 +53,9 @@ else
   done
 fi
 
-# Copy scripts
+# Copy scripts + WebUI
 unzip -o "$ZIPFILE" module.prop service.sh action.sh uninstall.sh -d "$MODPATH" >&2
+unzip -o "$ZIPFILE" "webroot/*" -d "$MODPATH" >&2
 
 # Record toggle state + target dirs for action.sh / service.sh
 echo on > "$MODPATH/state"
@@ -69,6 +70,8 @@ ui_print "- OTA removal will take effect after reboot"
 ui_print "- service.sh will disable OTA packages as fallback"
 ui_print "- Use the Action button in your manager to"
 ui_print "  toggle blocking on/off"
+ui_print "- KernelSU/APatch: a WebUI is also available"
+ui_print "  (Open WebUI on the module card)"
 ui_print ""
 ui_print "======================================="
 ui_print " Installation complete!"

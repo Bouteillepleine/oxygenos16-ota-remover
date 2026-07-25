@@ -24,6 +24,17 @@ com.oplus.sau
 com.oplus.sauhelper
 "
 
+# Canonical target list (same as customize.sh), used to rebuild
+# the targets file if it ever goes missing
+OTA_DIRS="
+/system_ext/app/OTA
+/system_ext/app/SystemAppUpdateService
+/system_ext/app/SAUHelper
+/product/priv-app/Cota
+/product/priv-app/NOTIFICATION
+/product/app/RomUpdate
+"
+
 set_desc() {
   sed -i "s|^description=.*|description=$1|" "$MODDIR/module.prop"
 }
@@ -54,6 +65,18 @@ pkg_present() {
 
 STATE=$(cat "$STATE_FILE" 2>/dev/null)
 [ -z "$STATE" ] && STATE=on
+
+# Rebuild the targets file if missing/empty; only trustworthy while
+# blocking is OFF (dirs are visible then), otherwise fall back to
+# the full canonical list so unhide still cleans everything up
+if [ ! -s "$TARGETS_FILE" ]; then
+  : > "$TARGETS_FILE"
+  for dir in $OTA_DIRS; do
+    if [ "$STATE" = on ] || [ -d "$dir" ]; then
+      echo "$dir" >> "$TARGETS_FILE"
+    fi
+  done
+fi
 
 echo "======================================="
 echo " OxygenOS 16 OTA Blocker"

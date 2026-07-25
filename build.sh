@@ -16,7 +16,8 @@ zip -r9 "$OUT" \
   service.sh \
   action.sh \
   uninstall.sh \
-  META-INF
+  META-INF \
+  webroot
 
 echo ""
 echo "Built $OUT"

@@ -1,5 +1,21 @@
 # Changelog
 
+## [1.4.0] - 2026-07-25
+
+### Added
+- WebUI for KernelSU / APatch managers (**Open WebUI** on the module
+  card): live blocking status, per-component and per-package state,
+  one-tap toggle, and the last action log. Status is gathered in a
+  single batched root exec to stay clear of OxygenOS's repeated-root-exec
+  heuristic; the toggle runs the same `action.sh` as the Action button.
+- `update.json` + `updateJson=` in `module.prop`, so managers can offer
+  updates directly from this repo's releases.
+
+### Changed
+- Author rebranded **YxxX → XxxY**.
+- `action.sh` now rebuilds a missing or empty targets file from the
+  canonical component list instead of silently toggling nothing.
+
 ## [1.3.0] - 2026-07-17
 
 ### Changed

@@ -4,3 +4,5 @@
 *.yml text eol=lf
 module.prop text eol=lf
 META-INF/** text eol=lf
+*.html text eol=lf
+*.json text eol=lf

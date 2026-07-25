@@ -49,6 +49,15 @@ The card's description line always shows the current state
 (`✅ OTA blocking ON` / `⭕ OTA blocking OFF`), including a reboot hint
 when one is needed. The state persists across reboots.
 
+## WebUI
+
+On KernelSU / APatch managers with WebUI support, the module card also
+offers **Open WebUI**: a status page showing whether blocking is on,
+the live state of every targeted directory (hidden / pending reboot /
+restored) and OTA package (disabled / enabled / not present), a one-tap
+toggle, and the output of the last toggle run. The toggle drives the
+same `action.sh` as the Action button, so both stay in sync.
+
 ## Install
 
 Flash the release zip in your root manager (KernelSU, APatch, or

@@ -2,5 +2,6 @@ id=oxygenos16-ota-blocker
 name=OxygenOS 16 OTA Blocker
 version=v1.3.0
 versionCode=4
-author=YxxX
+author=XxxY
 description=Blocks OTA updates on OxygenOS 16
+updateJson=https://raw.githubusercontent.com/Bouteillepleine/oxygenos16-ota-blocker/main/update.json
