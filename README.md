@@ -77,3 +77,7 @@ boot completes on Magisk — and the hidden apps return on reboot.
 ```
 
 Pushing a `v*` tag triggers the GitHub Actions release workflow.
+
+## License
+
+GPL-3.0-or-later. See [LICENSE](LICENSE).
